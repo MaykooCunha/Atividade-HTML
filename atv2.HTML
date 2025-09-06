@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulário de Contato</title>
+</head>
+<body>
+
+  <header>
+    <h1>Formulário de Contato</h1>
+    <p>Preencha os campos abaixo para entrar em contato.</p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+
+      <div>
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required minlength="3" maxlength="50">
+      </div>
+
+      <div>
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required>
+      </div>
+
+      <div>
+        <label for="telefone">Telefone:</label>
+        <input type="tel" id="telefone" name="telefone" required pattern="\(\d{2}\) \d{5}-\d{4}" placeholder="(XX) XXXXX-XXXX" title="Formato: (XX) XXXXX-XXXX">
+      </div>
+
+      <div>
+        <label for="idade">Idade:</label>
+        <input type="number" id="idade" name="idade" min="0" max="120" required>
+      </div>
+
+      <div>
+        <label for="site">Site pessoal:</label>
+        <input type="url" id="site" name="site" placeholder="https://exemplo.com">
+      </div>
+
+      <div>
+        <label for="mensagem">Mensagem:</label><br>
+        <textarea id="mensagem" name="mensagem" rows="4" cols="40" required></textarea>
+      </div>
+
+      <fieldset>
+        <legend>Turno de estudo:</legend>
+        <input type="radio" id="manha" name="turno" value="manha" required>
+        <label for="manha">Manhã</label>
+
+        <input type="radio" id="tarde" name="turno" value="tarde">
+        <label for="tarde">Tarde</label>
+
+        <input type="radio" id="noite" name="turno" value="noite">
+        <label for="noite">Noite</label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Interesses:</legend>
+        <input type="checkbox" id="prog" name="interesses" value="programacao">
+        <label for="prog">Programação</label>
+
+        <input type="checkbox" id="bd" name="interesses" value="banco">
+        <label for="bd">Banco de Dados</label>
+
+        <input type="checkbox" id="redes" name="interesses" value="redes">
+        <label for="redes">Redes</label>
+
+        <input type="checkbox" id="design" name="interesses" value="design">
+        <label for="design">Design</label>
+      </fieldset>
+
+      <div>
+        <label for="curso">Curso:</label>
+        <select id="curso" name="curso" required>
+          <option value="">Selecione...</option>
+          <option value="informatica">Informática</option>
+          <option value="eletrotecnica">Eletrotécnica</option>
+          <option value="mecanica">Mecânica</option>
+          <option value="administracao">Administração</option>
+        </select>
+      </div>
+
+      <div>
+        <label for="curriculo">Currículo (PDF):</label>
+        <input type="file" id="curriculo" name="curriculo" accept=".pdf" aria-label="Envie seu currículo em PDF">
+      </div>
+
+      <div>
+        <label for="senha">Senha:</label>
+        <input type="password" id="senha" name="senha" required minlength="6" maxlength="20">
+      </div>
+
+      <div>
+        <label for="confirma_senha">Confirmar Senha:</label>
+        <input type="password" id="confirma_senha" name="confirma_senha" required minlength="6" maxlength="20">
+      </div>
+
+      <div>
+        <label for="nascimento">Data de nascimento:</label>
+        <input type="date" id="nascimento" name="nascimento" required>
+      </div>
+
+      <div>
+        <label for="horario">Horário de atendimento preferido:</label>
+        <input type="time" id="horario" name="horario">
+      </div>
+
+      <div>
+        <button type="submit">Enviar</button>
+      </div>
+
+    </form>
+  </main>
+
+  <footer>
+    <p>© 2025 — Formulário de Contato — Aluno: Maykoo</p>
+  </footer>
+
+</body>
+</html>

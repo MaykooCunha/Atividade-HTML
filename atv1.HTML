@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atividade 1 - Linguagem de Formatação</title>
+</head>
+<body>
+    <!-- Cabeçalho com navegação -->
+    <header>
+        <h1>Atividade 1 - Linguagem de Formatação</h1>
+        <nav>
+            <ul>
+                <li><a href="#listas">Listas</a></li>
+                <li><a href="#imagens">Imagens</a></li>
+                <li><a href="#tabelas">Tabelas</a></li>
+                <li><a href="sobre.html">Sobre (link relativo)</a></li>
+                <li><a href="https://www.google.com" target="_blank">Google (link absoluto)</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Seção de Listas -->
+        <section id="listas">
+            <h2>Listas</h2>
+            
+            <h3>Lista não ordenada (5 itens)</h3>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>PHP</li>
+                <li>Python</li>
+            </ul>
+            
+            <h3>Lista ordenada (5 passos)</h3>
+            <ol>
+                <li>Abra o editor de código</li>
+                <li>Crie um novo arquivo HTML</li>
+                <li>Escreva a estrutura básica do HTML</li>
+                <li>Adicione o conteúdo desejado</li>
+                <li>Salve e visualize no navegador</li>
+            </ol>
+            
+            <h3>Lista de definição (3 termos)</h3>
+            <dl>
+                <dt>HTML</dt>
+                <dd>Linguagem de marcação utilizada para estruturar páginas web.</dd>
+                
+                <dt>CSS</dt>
+                <dd>Linguagem de estilo utilizada para definir a apresentação de documentos HTML.</dd>
+                
+                <dt>JavaScript</dt>
+                <dd>Linguagem de programação utilizada para criar interatividade em páginas web.</dd>
+            </dl>
+        </section>
+
+        <!-- Seção de Imagens -->
+        <section id="imagens">
+            <h2>Imagens</h2>
+            
+            <h3>Imagem com caminho relativo</h3>
+            <figure>
+                <img src="foto.jpg" alt="" width="200">
+                <figcaption>Figura 1: Imagem local com caminho relativo.</figcaption>
+            </figure>
+            
+            <h3>Imagem com caminho absoluto</h3>
+            <figure>
+                <img src="https://placehold.co/400x300" alt="Imagem de exemplo com fundo cinza e texto placeholder" width="400">
+                <figcaption>Figura 2: Imagem externa com caminho absoluto.</figcaption>
+            </figure>
+        </section>
+
+        <!-- Seção de Tabelas -->
+        <section id="tabelas">
+            <h2>Tabelas</h2>
+            
+            <h3>Educação Profissional (Brasil x SC)</h3>
+            <table border="1" width="100%" cellpadding="5" cellspacing="0">
+                <caption>Comparativo de matrículas na Educação Profissional (2014)</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Indicador</th>
+                        <th scope="col">Brasil</th>
+                        <th scope="col">Santa Catarina</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Total de matrículas</th>
+                        <td>1.741.528</td>
+                        <td>67.325</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Novas matrículas (%)</th>
+                        <td>11,7%</td>
+                        <td>3,1%</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3>IDEB (2013/2015/2017)</h3>
+            <table border="1" width="100%" cellpadding="5" cellspacing="0">
+                <caption>Evolução do IDEB por etapa de ensino</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Etapa de Ensino</th>
+                        <th scope="col">Local</th>
+                        <th scope="col">2013</th>
+                        <th scope="col">2015</th>
+                        <th scope="col">2017</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row" rowspan="2">Anos Iniciais</th>
+                        <th scope="row">Brasil</th>
+                        <td>4,7</td>
+                        <td>5,2</td>
+                        <td>5,5</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SC</th>
+                        <td>5,5</td>
+                        <td>5,8</td>
+                        <td>6,0</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="2">Anos Finais</th>
+                        <th scope="row">Brasil</th>
+                        <td>4,4</td>
+                        <td>4,7</td>
+                        <td>5,0</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SC</th>
+                        <td>5,1</td>
+                        <td>5,5</td>
+                        <td>5,7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row" rowspan="2">Ensino Médio</th>
+                        <th scope="row">Brasil</th>
+                        <td>3,9</td>
+                        <td>4,3</td>
+                        <td>4,7</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">SC</th>
+                        <td>4,4</td>
+                        <td>4,7</td>
+                        <td>5,2</td>
+                    </tr>
+                </tbody>
+            </table>
+            
+            <h3>Discografia dos Beatles</h3>
+            <table border="1" width="100%" cellpadding="5" cellspacing="0">
+                <caption>Principais álbuns dos Beatles</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">Álbum</th>
+                        <th scope="col">Ano</th>
+                        <th scope="col">Capa</th>
+                        <th scope="col">Observações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Abbey Road</td>
+                        <td>1969</td>
+                        <td>
+                            <figure>
+                                <img src="https://placehold.co/100x100?text=Abbey+Road" alt="Capa do álbum Abbey Road mostrando os Beatles atravessando a rua" width="100">
+                                <figcaption>Capa Abbey Road</figcaption>
+                            </figure>
+                        </td>
+                        <td>Último álbum gravado pelos Beatles</td>
+                    </tr>
+                    <tr>
+                        <td>Let It Be</td>
+                        <td>1970</td>
+                        <td>
+                            <figure>
+                                <img src="https://placehold.co/100x100?text=Let+It+Be" alt="Capa do álbum Let It Be com retratos dos integrantes" width="100">
+                                <figcaption>Capa Let It Be</figcaption>
+                            </figure>
+                        </td>
+                        <td>Álbum lançado após a separação do grupo</td>
+                    </tr>
+                    <tr>
+                        <td>Revolver</td>
+                        <td>1966</td>
+                        <td>
+                            <figure>
+                                <img src="https://placehold.co/100x100?text=Revolver" alt="Capa do álbum Revolver com desenho em preto e branco" width="100">
+                                <figcaption>Capa Revolver</figcaption>
+                            </figure>
+                        </td>
+                        <td>Considerado um dos álbuns mais influentes de todos os tempos</td>
+                    </tr>
+                    <tr>
+                        <td>Sgt. Pepper's</td>
+                        <td>1967</td>
+                        <td>
+                            <figure>
+                                <img src="https://placehold.co/100x100?text=Sgt+Pepper" alt="Capa colorida do álbum Sgt. Pepper's Lonely Hearts Club Band" width="100">
+                                <figcaption>Capa Sgt. Pepper's</figcaption>
+                            </figure>
+                        </td>
+                        <td>Álbum conceitual que revolucionou a produção musical</td>
+                    </tr>
+                    <tr>
+                        <td>Help!</td>
+                        <td>1965</td>
+                        <td>
+                            <figure>
+                                <img src="https://placehold.co/100x100?text=Help!" alt="Capa do álbum Help! com os Beatles formando a palavra Help com os braços" width="100">
+                                <figcaption>Capa Help!</figcaption>
+                            </figure>
+                        </td>
+                        <td>Trilha sonora do segundo filme dos Beatles</td>
+                    </tr>
+                    <tr>
+                        <td>A Hard Day's Night</td>
+                        <td>1964</td>
+                        <td>
+                            <figure>
+                                <img src="https://placehold.co/100x100?text=Hard+Day" alt="Capa do álbum A Hard Day's Night com múltiplas fotos dos Beatles" width="100">
+                                <figcaption>Capa Hard Day's Night</figcaption>
+                            </figure>
+                        </td>
+                        <td>Primeiro álbum com composições exclusivas de Lennon/McCartney</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <article>
+            <h2>Os Beatles: A Banda que Revolucionou a Música</h2>
+            
+            <p>Os Beatles foram uma banda de rock britânica formada em Liverpool em 1960, composta por John Lennon, Paul McCartney, George Harrison e Ringo Starr. É amplamente considerada a banda mais influente de todos os tempos. O grupo foi fundamental para o desenvolvimento da contracultura da década de 1960 e para o reconhecimento da música popular como forma de arte.</p>
+            
+            <figure>
+                <img src="beatles.jpg" alt="Os quatro integrantes dos Beatles: John, Paul, George e Ringo" width="400x300">
+                <figcaption>Os Beatles: John Lennon, Paul McCartney, George Harrison e Ringo Starr</figcaption>
+            </figure>
+            
+            <p>Enraizados no skiffle, beat e rock and roll da década de 1950, seu som incorporava elementos da música clássica e pop tradicional de maneiras inovadoras. Eles também lideraram a invasão britânica nos Estados Unidos a partir de 1964 e foram reconhecidos como pioneiros em estúdio, explorando técnicas de gravação e abordagens composicionais que expandiram as possibilidades da música popular.</p>
+            
+            <p>Ao longo de sua carreira, os Beatles venderam mais de 800 milhões de discos em todo o mundo, tornando-se a banda mais vendida da história. Eles tiveram mais álbuns número um nas paradas britânicas e venderam mais singles no Reino Unido do que qualquer outro artista. Em 2008, a Billboard divulgou uma lista dos artistas de sucesso de todos os tempos na Billboard Hot 100, classificando os Beatles em primeiro lugar.</p>
+        </article>
+
+        
+    </main>
+
+    <section id="caminhos">
+      <h2>Caminhos relativos e absolutos</h2>
+      <p>Um <b>caminho relativo</b> aponta para um arquivo em relação à pasta do seu HTML (não começa com <i>http</i>). Já um <b>caminho absoluto</b> inclui o endereço completo com protocolo (<i>https</i>).
+
+      <h3>Exemplos — Caminhos relativos</h3>
+      <p>
+        Imagem (relativo): <img src="imagens/abbey-road.jpg" alt="Exemplo de imagem relativa Abbey Road" width="80">
+        |
+        Link (relativo): <a href="sobre.html">sobre.html</a>
+      </p>
+
+      <h3>Exemplos — Caminhos absolutos</h3>
+      <p>
+        Imagem (absoluto): <img src="https://upload.wikimedia.org/wikipedia/en/2/25/LetItBe.jpg" alt="Exemplo de imagem absoluta Let It Be" width="80">
+        |
+        Link (absoluto): <a href="https://www.thebeatles.com" target="_blank">https://www.thebeatles.com</a>
+      </p>
+    </section>
+
+  </main>
+
+    <footer>
+        <p>&copy; 2025 Atividade de Linguagem de Formatação. Desenvolvido por Maykoo Cunha.</p>
+    </footer>
+</body>
+</html>
